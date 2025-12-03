@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Продажа билетов</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+        }
+
+        header {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .concerts {
+            max-width: 900px;
+            margin: 40px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            border-radius: 10px;
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+            transition: 0.3s;
+            border: 1px solid #333;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            border-color: #555;
+        }
+
+        .card img {
+            width: 140px;
+            height: 140px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .info {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .date-city {
+            color: #bbb;
+        }
+
+        .buy-btn {
+            background: #e60023;
+            border: none;
+            padding: 12px 18px;
+            font-size: 16px;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .buy-btn:hover {
+            background: #ff0033;
+        }
+    </style>
+</head>
+<body>
+
+<header>🎫 Продажа билетов на концерты</header>
+
+<div class="concerts">
+
+    <div class="card">
+        <img src="https://i.imgur.com/CjvAqgB.jpeg" alt="Баста">
+        <div class="info">
+            <div>
+                <div class="title">Баста</div>
+                <div class="date-city">20 декабря — Алматы</div>
+            </div>
+            <button class="buy-btn">Купить билет</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://i.imgur.com/ZmXIaQn.jpeg" alt="9mice">
+        <div class="info">
+            <div>
+                <div class="title">9mice</div>
+                <div class="date-city">15 января — Астана</div>
+            </div>
+            <button class="buy-btn">Купить билет</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://i.imgur.com/Mp2qV6M.jpeg" alt="Тимати">
+        <div class="info">
+            <div>
+                <div class="title">Тимати</div>
+                <div class="date-city">3 февраля — Караганда</div>
+            </div>
+            <button class="buy-btn">Купить билет</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://i.imgur.com/0aMNtIo.jpeg" alt="OOES">
+        <div class="info">
+            <div>
+                <div class="title">OOES</div>
+                <div class="date-city">10 марта — Шымкент</div>
+            </div>
+            <button class="buy-btn">Купить билет</button>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
